@@ -5,7 +5,7 @@ from typing import Protocol
 from app.models import Account
 
 ACCOUNT_UPDATED_TOPIC = "account.updated"
-ACCOUNT_UPDATED_SCHEMA_VERSION = 1
+ACCOUNT_UPDATED_SCHEMA_VERSION = 2
 
 
 def account_updated_event(account: Account) -> dict:

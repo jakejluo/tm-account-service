@@ -8,7 +8,7 @@ from app.events import ACCOUNT_UPDATED_TOPIC, EventPublisher, account_updated_ev
 from app.models import Account
 from app.schemas import AccountCreate, AccountOut
 
-app = FastAPI(title="account-service", version="1.0.0")
+app = FastAPI(title="account-service", version="1.1.0")
 _publisher = build_publisher()
 
 

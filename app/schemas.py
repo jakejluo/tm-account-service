@@ -14,7 +14,7 @@ class LoyaltyTier(str, Enum):
 
 class AccountCreate(BaseModel):
     account_holder_name: str = Field(min_length=1, max_length=120)
-    email: EmailStr
+    email: EmailStr | None = None
     loyalty_tier: LoyaltyTier = LoyaltyTier.STANDARD
 
 
@@ -23,6 +23,6 @@ class AccountOut(BaseModel):
 
     account_id: uuid.UUID
     account_holder_name: str
-    email: EmailStr
+    email: EmailStr | None
     loyalty_tier: LoyaltyTier
     updated_at: datetime
